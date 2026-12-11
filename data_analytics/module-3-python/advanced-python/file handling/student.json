@@ -1,0 +1,12 @@
+{
+    "id": 1,
+    "name": "vaidehi",
+    "age": 20,
+    "salary": 25000,
+    "department": "IT",
+    "skills": [
+        "python",
+        "java",
+        "sql"
+    ]
+}
